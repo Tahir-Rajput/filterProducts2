@@ -1,0 +1,132 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(245, 244, 242);
+}
+
+.main {
+    width: 100%;
+    padding: 20px;
+}
+
+.main input {
+    border: none;
+    outline: none;
+    width: 400px;
+    padding: 10px 2px;
+    font-size: 15px;
+}
+
+.srh-btn {
+    padding: 12px;
+    color: white;
+    background-color: rgb(78, 78, 219);
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    transition: 0.1s all;
+    cursor: pointer;
+}
+
+.srh-btn:hover {
+    background-color: rgb(22, 22, 151);
+}
+
+.line {
+    width: 400px;
+    height: 1px;
+    color: black;
+    background-color: black;
+    margin-bottom: 10px;
+}
+
+.buttons {
+    margin-block: 15px;
+}
+
+.buttons button {
+    padding: 13px 25px;
+    background: transparent;
+    border: 1.5px solid #1b4f8b;
+    color: rgb(73, 73, 211);
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.buttons .active {
+    background: rgb(73, 73, 211);
+    border: 1.5px solid rgb(73, 73, 211);
+    color: white;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+}
+
+.content {
+    width: 100%;
+    padding: 30px;
+}
+
+.img-contaner img {
+    width: 100%;
+    padding: 15px;
+    height: 200px;
+    border-radius: 16px;
+}
+
+.img-contaner {
+    text-align: center;
+}
+
+.card {
+    width: 250px;
+    height: 250px;
+    background-color: white;
+    border-radius: 3px;
+}
+
+.title-div {
+    text-align: start;
+    padding: 0 20px;
+}
+
+
+
+
+
+@media (max-width : 600px) {
+    .main input {
+        width: 250px;
+
+    }
+
+    .line {
+        width: 250px;
+
+    }
+
+    .buttons button {
+        padding: 8px 15px;
+    }
+    .content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+}
+}
+
+@media (max-width:400px) {
+    .buttons button {
+        padding: 5px 7px;
+    }
+}

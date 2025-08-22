@@ -1,0 +1,26 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtering products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="main">
+        <input type="text" placeholder="Search product name here" class="my-input">
+        <button class="srh-btn">Search</button>
+        <div class="line"></div>
+        <div class="buttons">
+            <button data-filter="all" class="active">All</button>
+            <button data-filter="Topwear">Top wear</button>
+            <button data-filter="Bottomwear">Bottom wear</button>
+            <button data-filter="jacket">Jacket</button>
+            <button data-filter="watch">Watch</button>
+        </div>
+    </div>
+
+    <div class="content"></div>
+    <script src="app.js"></script>
+</body>
+</html>
